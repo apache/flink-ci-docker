@@ -106,7 +106,7 @@ ENV MAVEN_HOME=/usr/share/maven
 # MAVEN_USER_HOME is honored by both wrappers and lives outside /root, so the cache is found regardless of $HOME or uid;
 # it is world-writable so versions not pre-warmed here can still be downloaded by any user.
 ENV MAVEN_USER_HOME=/opt/maven-user-home
-ARG MAVEN_WARM="3.8.6:ccf20a80e75a17ffc34d47c5c95c98c39d426ca17d670f09cd91e877072a9309 3.9.16:5af3b743dd8b876b5c45da33b676251e5f1687712644abb4ee519ca56e1d89ce"
+ARG MAVEN_WARM="3.8.6:ccf20a80e75a17ffc34d47c5c95c98c39d426ca17d670f09cd91e877072a9309 3.9.16:5af3b743dd8b876b5c45da33b676251e5f1687712644abb4ee519ca56e1d89ce 3.10.2:7d69999d218e025cf1c14691ba748a09706e47999bd505009403cef9d757c2df"
 ARG MAVEN_WRAPPER_VERSION=3.3.4
 RUN set -eux; \
     work="$(mktemp -d)"; cd "$work"; \
